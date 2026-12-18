@@ -1,0 +1,13 @@
+<section class="band" id="services">
+  <div class="in">
+    <h2>What your website can do</h2>
+    <div class="grid">
+      @for (service of services; track service.title) {
+        <article>
+          <h3>{{ service.title }}</h3>
+          <p>{{ service.text }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

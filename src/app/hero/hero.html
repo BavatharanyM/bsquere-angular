@@ -1,0 +1,10 @@
+<section class="hero">
+  <div class="tabs">
+    @for (demo of demos; track demo.tab) {
+      <button [attr.aria-selected]="$index === selected()" (click)="selected.set($index)">
+        {{ demo.tab }}
+      </button>
+    }
+  </div>
+  <h2>{{ currently_selected().title }}</h2>
+</section>
