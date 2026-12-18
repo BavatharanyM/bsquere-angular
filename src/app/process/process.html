@@ -1,0 +1,13 @@
+<section class="band steps" id="process">
+  <div class="in">
+    <h2>From first call to live site</h2>
+    <ol>
+      @for (step of steps; track step.title) {
+        <li>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.text }}</p>
+        </li>
+      }
+    </ol>
+  </div>
+</section>

@@ -2,9 +2,10 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Hero } from './hero/hero';
 import { Services } from './services/services';
+import { Process } from './process/process';
 
 @Component({
-  imports: [Hero, Services],
+  imports: [Hero, Services, Process],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
